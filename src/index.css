@@ -1,0 +1,55 @@
+/* Custom Modern Reset */
+:root {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark; /* Force dark for the "Founder" aesthetic */
+  background-color: #020617; /* Deepest blue/black */
+  color: #f8fafc;
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Prevent horizontal scroll from background blobs */
+  overflow-x: hidden; 
+  background: radial-gradient(circle at top right, #0f172a, #020617);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Typography polish */
+h1 {
+  margin: 0;
+}
+
+/* Link and Focus resets */
+button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Smooth scroll for long forms if necessary */
+html {
+  scroll-behavior: smooth;
+}
