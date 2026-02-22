@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 
 // Your Verified Deployment URL
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw-5WkUuzqMBHZ4YKvkpHXXbwq12y7AHgB0HT1Zrbz9-nO8AI2BVdwVl0AYwFZz8aIA/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyT7D2Nn-AzmAz9lunlUK8-xvaV18vWFg88WcB0r2zaPlrgHDxRtOd-bXoC6f5EZGQ/exec";
 
 export default function ApplicationForm() {
   const [submitted, setSubmitted] = useState(false);
